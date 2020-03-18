@@ -2,14 +2,14 @@
 
 ## Preparation du FDS(Five Design Sketching)
 ### 1. Variables
-   les variables sont : country or area(pays) ,year(année) et value(valeur)
-   les paramétres et leurs noms :
-     pays:les 16 pays de la CEDEAO (Bénin, Burkina Fasso, Cap-vert, Côte-d'ivoire, Gambie, Ghana, Guinée, Guinée-Bissau, 
-      Liberia, Mali, Niger, Nigeria, Sénégal, Sierra Leone,Togo
-      année: c'est de 2000 à 2012
-      valeur: (nombre de cas confirmés) de 0 à 1537322
-   les variables sont-elles dépendantes ou indépendantes?
-   les valeurs varient en fonction de l'année et du pays donc les trois variables sont toutes dépendantes.
+   les variables sont : country or area(pays) ,year(année) et value(valeur);
+ les paramétres et leurs noms :
+  pays:les 16 pays de la CEDEAO (Bénin, Burkina Fasso, Cap-vert, Côte-d'ivoire, Gambie, Ghana, Guinée, Guinée-Bissau, 
+      Liberia, Mali, Niger, Nigeria, Sénégal, Sierra Leone,Togo)
+   année: c'est de 2000 à 2012
+   valeur: (nombre de cas confirmés) de 0 à 1537322
+ les variables sont-elles dépendantes ou indépendantes?;
+ les valeurs varient en fonction de l'année et du pays donc les trois variables sont toutes dépendantes.,
 ### 2. Types de données
      les types de données sont:
        _pays: les données correspondent aux 16 pays membres de la CEDEAO
