@@ -1,5 +1,11 @@
 # Welcome to the Projet-Visualisation-int-ractive-de-donn-es wiki!
 
+## Etat d'avancement du projet
+    Mercredi 04/03/2020: Création de l'organisation et du fichier README
+    Lundi 16/03/2020: Recherche et ajout des données dans le projet
+    Mercredi 18/03/2020: Création du github page et préparation du FDS
+
+
 ## Preparation du FDS(Five Design Sketching)
 ### 1. Variables
      _les variables sont: country or area(pays) ,year(année) et value(valeur)
