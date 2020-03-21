@@ -16,7 +16,7 @@
 #### 1. Variables et Paramètres
         - Country or area (pays) : les 16 pays de la CEDEAO 
         - Year (année) : De 2000 à 2012
-        - Value (valeur) : nombre de cas confirmés de 0 à 1537322.
+        - Value (valeur) : nombre de cas confirmés de 0 à 1915762.
 Les variables sont dépendantes parce que variant en fonction des paramètres.
 #### 2. Types de données
        - Pays  : 16 pays membres de la CEDEAO
