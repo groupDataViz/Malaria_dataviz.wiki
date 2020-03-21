@@ -1,13 +1,13 @@
 ## Welcome to the Projet-Visualisation-int-ractive-de-donn-es wiki!
 
 ## Etat d'avancement du projet
-    **1. Mercredi 04/03/2020**
-       * Création de l'organisation groupDataViz pour travailler parallèlement sur le projet.
-       * Création du fichier README
-    **2. Lundi 16/03/2020** 
-        * Recherche et ajout des données dans le projet
-    **3. Mercredi 18/03/2020 
-        * Création du github page et préparation du FDS
+   ** 1. Mercredi 04/03/2020**
+       Création de l'organisation groupDataViz pour travailler parallèlement sur le projet.
+       Création du fichier README
+  ** 2. Lundi 16/03/2020**
+        Recherche et ajout des données dans le projet
+    **3. Mercredi 18/03/2020**
+        Création du github page et préparation du FDS
 
 
 ## Preparation du FDS(Five Design Sketching)
