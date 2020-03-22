@@ -2,14 +2,14 @@
 
 ### Etat d'avancement du projet
    ####  1. Mercredi 04/03/2020
-           Création de l'organisation groupDataViz pour travailler parallèlement sur le projet.
-           Création du fichier README
+      Création de l'organisation groupDataViz pour travailler parallèlement sur le projet.
+      Création du fichier README
    #### 2. Lundi 16/03/2020
-           Choix du sujet : visualisation des cas confirmés du Paludisme dans les pays de la CEDEAO.
-           Collecte de données :[source](http://data.un.org/Data.aspx?d=WHO&f=MEASURE_CODE%3aWHS3_48)
+      Choix du sujet : visualisation des cas confirmés du Paludisme dans les pays de la CEDEAO.
+      Collecte de données :[source](http://data.un.org/Data.aspx?d=WHO&f=MEASURE_CODE%3aWHS3_48)
    #### 3. Mercredi 18/03/2020
-           Création du github page
-           Préparation du FDS : Five Design Sketching
+      Création du github page
+      Préparation du FDS : Five Design Sketching
 
 
 ### Preparation du FDS (Five Design Sketching)
