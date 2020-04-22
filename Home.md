@@ -15,7 +15,11 @@
       Préparation du FDS : Five Design Sketching: [page](https://github.com/groupDataViz/Projet-Visualisation-int-ractive-de-donn-es/wiki/FDS_preparation)
    #### 4. Samedi 28/03/2020
        Création de la page wiki Design: [page](https://github.com/groupDataViz/Projet-Visualisation-int-ractive-de-donn-es/wiki/Design)
-        
+   #### 5. Samedi 04/04/2020
+        Répartition des tâches.
+   #### 6. Mercredi 22/04/2020
+        Finalisation et rendu du projet.
+  
 
 
 
