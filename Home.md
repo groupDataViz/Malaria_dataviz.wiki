@@ -19,6 +19,9 @@
         Répartition des tâches.
    #### 6. Mercredi 22/04/2020
         Finalisation et rendu du projet.
+   #### 7. Lundi 04/05/2020
+        Correction de l'article ( Format TVGC).
+        Amélioration de la visualisation sur carte.
   
 
 
