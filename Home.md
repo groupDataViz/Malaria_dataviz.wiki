@@ -22,7 +22,9 @@
    #### 7. Lundi 04/05/2020
         Correction de l'article ( Format TVGC).
         Amélioration de la visualisation sur carte.
-  
+   #### 8. Samedi 09/05/20
+        Amélioration du site web
+        Création du Piechart
 
 
 
