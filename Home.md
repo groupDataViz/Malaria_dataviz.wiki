@@ -1,4 +1,4 @@
- ## Bienvenue sur le wiki du projet de visualisation intéractive de données!
+ ## Bienvenue sur le wiki du projet de visualisation intéractive de données, Vous pouvez voir le menu à droite.
 
 ### Etat d'avancement du projet
 
