@@ -11,7 +11,7 @@
 ![](https://github.com/groupDataViz/Projet-Visualisation-int-ractive-de-donn-es/blob/master/sketches/Croquis%204.jpeg)
 
 ### Croquis 5
-![](https://github.com/groupDataViz/Projet-Visualisation-int-ractive-de-donn-es/tree/master/sketches)
+![](https://github.com/groupDataViz/Projet-Visualisation-int-ractive-de-donn-es/blob/master/sketches/Croquis%205.jpeg)
 ### Tableau 1
 ![](https://github.com/groupDataViz/Projet-Visualisation-int-ractive-de-donn-es/blob/master/sketches/CEDEAO.PNG)
 
